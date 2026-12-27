@@ -8,10 +8,16 @@
 
 ## About me
 
-I'm a software engineering student at COMSATS University, graduating in 2027. I build web and mobile apps from the interface down to the database, and lately I've been working on how to test, deploy and monitor them.
+I'm Sinnan, a software engineering student at COMSATS University, graduating in 2027. I like taking an idea all the way to a working product: the interface, the API behind it, the database, and the setup that gets it running on a server.
+
+I started with small games and practice programs in Python, Java and C++. Since then I've moved on to full applications: web platforms in React and Next.js, mobile apps in Flutter, and backends in Node.js and FastAPI. Two projects show where I am now. **Smart-Fit** is an AI fashion assistant that suggests clothes in your size and lets you try them on virtually. **Trade-Pulse** follows live currency rates and uses machine learning to forecast prices.
+
+Lately I've been focusing on what happens after the code is written. For my **Appointment Management System** I worked with Docker, Kubernetes, Terraform and Ansible on AWS, along with automated tests, security scans and live monitoring.
 
 - 🎓 **Education:** BS Software Engineering, COMSATS University (expected 2027)
-- 💬 **Ask me about:** React, Node.js, Flutter and Python
+- 🔭 **Recent work:** Smart-Fit and the Appointment Management System
+- 🌱 **Focusing on:** DevOps, cloud deployment and AI features in real apps
+- 💬 **Ask me about:** React, Next.js, Node.js, Flutter, Python and Docker
 - ⚡ **Fun fact:** I love fixing bugs for hours 😉
 
 ## Projects

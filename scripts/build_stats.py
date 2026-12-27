@@ -41,18 +41,14 @@ def fetch():
         after = page["endCursor"]
 
 
-def streaks(days):
-    """(current, longest). An empty today does not break the current streak."""
-    longest = run = 0
-    for d in days:
-        run = run + 1 if d else 0
-        longest = max(longest, run)
-    current = 0
-    for d in reversed(days[:-1] if days and not days[-1] else days):
-        if not d:
-            break
-        current += 1
-    return current, longest
+def language_sizes(repos):
+    sizes = {}
+    for repo in repos:
+        for e in repo["languages"]["edges"]:
+            name = e["node"]["name"]
+            if name not in NOT_LANGUAGES:
+                sizes[name] = sizes.get(name, 0) + e["size"]
+    return sizes
 
 
 def card(height, title, label, body):
@@ -66,21 +62,20 @@ def card(height, title, label, body):
             f'<text x="32" y="44" font-size="19" font-weight="600" fill="{INK}">{escape(title)}</text>\n{body}\n</svg>\n')
 
 
-def stats_card(user):
+def stats_card(user, repos):
     cc = user["contributionsCollection"]
     cal = cc["contributionCalendar"]
     weeks = [w["contributionDays"] for w in cal["weeks"]]
-    current, longest = streaks([d["contributionCount"] for w in weeks for d in w])
+    active = sum(1 for w in weeks for d in w if d["contributionCount"])
     tiles = [("Contributions", cal["totalContributions"]), ("Commits", cc["totalCommitContributions"]),
-             ("Longest streak", f"{longest} days" if longest != 1 else "1 day"),
-             ("Current streak", f"{current} days" if current != 1 else "1 day"),
-             ("Pull requests, all time", user["pullRequests"]["totalCount"]),
-             ("Public repos", user["repositories"]["totalCount"])]
+             ("Active days", active),
+             ("Public repos", user["repositories"]["totalCount"]),
+             ("Languages used", len(language_sizes(repos))),
+             ("Pull requests, all time", user["pullRequests"]["totalCount"])]
     body = ""
     for i, (name, value) in enumerate(tiles):
         x, y = 32 + (i % 3) * 264, 92 + (i // 3) * 74
-        value = f"{value:,}" if isinstance(value, int) else value
-        body += (f'<text x="{x}" y="{y}" font-size="32" font-weight="700" fill="{INK}">{value}</text>'
+        body += (f'<text x="{x}" y="{y}" font-size="32" font-weight="700" fill="{INK}">{value:,}</text>'
                  f'<text x="{x}" y="{y + 24}" font-size="15" fill="{MUTED}">{name}</text>\n')
     totals = [sum(d["contributionCount"] for d in w) for w in weeks]
     top, base, height = max(totals + [1]), 330, 82
@@ -102,12 +97,7 @@ def stats_card(user):
 
 
 def languages_card(repos):
-    sizes = {}
-    for repo in repos:
-        for e in repo["languages"]["edges"]:
-            name = e["node"]["name"]
-            if name not in NOT_LANGUAGES:
-                sizes[name] = sizes.get(name, 0) + e["size"]
+    sizes = language_sizes(repos)
     total = sum(sizes.values()) or 1
     ranked = sorted(sizes.items(), key=lambda kv: -kv[1])
     rows = ranked[:7]
@@ -129,5 +119,5 @@ def languages_card(repos):
 if __name__ == "__main__":
     user, repos = fetch()
     ASSETS.mkdir(exist_ok=True)
-    (ASSETS / "stats.svg").write_text(stats_card(user), encoding="utf-8", newline="\n")
+    (ASSETS / "stats.svg").write_text(stats_card(user, repos), encoding="utf-8", newline="\n")
     (ASSETS / "languages.svg").write_text(languages_card(repos), encoding="utf-8", newline="\n")
