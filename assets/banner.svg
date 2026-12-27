@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sinnan Hussain, Software Engineer. +92 324 6018002; github.com/khawajasinnan; Software Engineering, COMSATS">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12171e"/><stop offset="1" stop-color="#1d2229"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#c08f6c" stop-opacity=".42"/><stop offset="1" stop-color="#c08f6c" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="340" rx="18"/></clipPath>
+<clipPath id="bar"><rect x="60" y="222" width="620" height="58" rx="12"/></clipPath>
+</defs>
+<style>
+.label{font:600 14px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:1.5px;fill:#d9a07a}
+.value{font:500 22px 'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;fill:#f4efe9}
+.glow{animation:drift 14s ease-in-out infinite alternate}
+.slide{opacity:0;animation:slide 12s cubic-bezier(.2,.7,.2,1) infinite}
+.timer{transform-box:fill-box;transform-origin:left;animation:timer 4s linear infinite}
+.code{transform-box:fill-box;transform-origin:left;animation:code 9s cubic-bezier(.2,.7,.2,1) infinite both}
+.intro{animation:intro .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes drift{to{transform:translate(-520px,40px)}}
+@keyframes slide{0%{opacity:0;transform:translateY(26px)}4.67%{opacity:1;transform:none}29.33%{opacity:1;transform:none}33.33%,100%{opacity:0;transform:translateY(-26px)}}
+@keyframes timer{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes code{0%{transform:scaleX(0)}7%,92%{transform:scaleX(1);opacity:1}98%,100%{transform:scaleX(1);opacity:0}}
+@keyframes intro{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.slide:first-of-type{opacity:1}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="340" fill="url(#bg)"/>
+<circle class="glow" cx="960" cy="120" r="330" fill="url(#glow)"/>
+<g class="intro">
+<text x="58" y="124" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-1.5" fill="#f4efe9">Sinnan Hussain</text>
+<text x="61" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="500" fill="#d9a07a">Software Engineer</text>
+</g>
+<rect x="60" y="222" width="620" height="58" rx="12" fill="#0b0f14" fill-opacity=".72"/>
+<g clip-path="url(#bar)"><g><g class="slide" style="animation-delay:0s"><text x="84" y="257" class="label">PHONE</text><text x="196" y="258" class="value">+92 324 6018002</text></g><g class="slide" style="animation-delay:4s"><text x="84" y="257" class="label">GITHUB</text><text x="196" y="258" class="value">github.com/khawajasinnan</text></g><g class="slide" style="animation-delay:8s"><text x="84" y="257" class="label">STUDYING</text><text x="196" y="258" class="value">Software Engineering, COMSATS</text></g></g>
+<rect class="timer" x="60" y="277" width="620" height="3" fill="#c08f6c"/></g>
+<rect x="790" y="58" width="350" height="238" rx="14" fill="#0b0f14" fill-opacity=".78" stroke="#39414b"/>
+<path d="M790 96h350" stroke="#39414b"/>
+<circle cx="814" cy="77" r="5" fill="#59636f"/><circle cx="832" cy="77" r="5" fill="#59636f"/><circle cx="850" cy="77" r="5" fill="#59636f"/>
+<rect class="code" style="animation-delay:0.00s" x="822" y="122" width="54" height="9" rx="4.5" fill="#d9a07a"/><rect class="code" style="animation-delay:0.22s" x="886" y="122" width="96" height="9" rx="4.5" fill="#e9e2da"/><rect class="code" style="animation-delay:0.44s" x="844" y="146" width="38" height="9" rx="4.5" fill="#d9a07a"/><rect class="code" style="animation-delay:0.66s" x="892" y="146" width="70" height="9" rx="4.5" fill="#6f7a86"/><rect class="code" style="animation-delay:0.88s" x="972" y="146" width="52" height="9" rx="4.5" fill="#e9e2da"/><rect class="code" style="animation-delay:1.10s" x="844" y="170" width="120" height="9" rx="4.5" fill="#e9e2da"/><rect class="code" style="animation-delay:1.32s" x="974" y="170" width="34" height="9" rx="4.5" fill="#d9a07a"/><rect class="code" style="animation-delay:1.54s" x="866" y="194" width="62" height="9" rx="4.5" fill="#6f7a86"/><rect class="code" style="animation-delay:1.76s" x="938" y="194" width="88" height="9" rx="4.5" fill="#e9e2da"/><rect class="code" style="animation-delay:1.98s" x="866" y="218" width="46" height="9" rx="4.5" fill="#d9a07a"/><rect class="code" style="animation-delay:2.20s" x="922" y="218" width="104" height="9" rx="4.5" fill="#6f7a86"/><rect class="code" style="animation-delay:2.42s" x="844" y="242" width="84" height="9" rx="4.5" fill="#e9e2da"/><rect class="code" style="animation-delay:2.64s" x="822" y="266" width="30" height="9" rx="4.5" fill="#d9a07a"/>
+</g></svg>

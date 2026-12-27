@@ -1,39 +1,76 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Sinnan Hussain, Software Engineer" width="100%">
+</p>
 
+<p align="center">
+  <img src="assets/typing.svg" alt="Hi there, I'm Sinnan Hussain. I build full-stack web apps and Flutter mobile apps, and ship them with Docker, Kubernetes and AWS." width="100%">
+</p>
 
-![White Minimalist Corporate Personal Profile LinkedIn Banner](https://github.com/khawajasinnan/khawajasinnan/assets/156596296/9ddd74ba-d91d-4493-83da-cdad9278c58d)
+## About me
 
+I'm a software engineering student at COMSATS University, graduating in 2027. I build web and mobile apps from the interface down to the database, and lately I've been working on how to test, deploy and monitor them.
 
-# Hi there, I'm Sinnan Hussain 👋
+- 🎓 **Education:** BS Software Engineering, COMSATS University (expected 2027)
+- 💬 **Ask me about:** React, Node.js, Flutter and Python
+- ⚡ **Fun fact:** I love fixing bugs for hours 😉
 
-I am a dedicated and passionate software engineer currently pursuing my degree at COMSATS University. With a strong foundation in computer science principles and a growing proficiency in various programming languages and technologies, I am eager to apply my skills to real-world projects and contribute to innovative solutions.
+## Projects
 
-My journey into software engineering started with a fascination for how technology can solve complex problems and improve lives. This curiosity led me to immerse myself in learning different programming languages, building projects, and constantly seeking out new challenges.
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Smart-Fit](https://github.com/khawajasinnan/Smart-Fit) | AI fashion assistant for the Pakistani market, with a stylist chat and virtual try-on | Flutter, FastAPI, Supabase |
+| [Appointment Management System](https://github.com/khawajasinnan/appointment-management-system) | Online appointment booking with a full DevOps setup around it | Express, PostgreSQL, Kubernetes, Terraform |
+| [Trade-Pulse](https://github.com/khawajasinnan/Trade-pulse) | Forex analytics with live rates, price forecasts and news sentiment | Next.js, Express, Prisma |
+| [Hisaab](https://github.com/khawajasinnan/Hisaab) | Splits shared expenses and tracks who owes what | Flutter, Dart |
+| [My Portfolio](https://github.com/khawajasinnan/My-Portfolio) | Personal portfolio with an interactive 3D scene | React, Three.js, GSAP |
 
-- 🎓 **Education:** Studying **Software Engineering** at COMSATS University
-- 🌱 **Currently Learning:** Python, DSA, Software Designing, etc.
-- 💬 **Ask me about:** [HTML5, CSS3, JavaScript, C++, etc.]
-- 📫 **How to reach me:** [khsinnan123@gmail.com](mailto:khsinnan123@gmail.com)
-- ⚡ **Fun fact:** I love fixing the bugs for hours 😉
-
-- **Passionate about Technology:** I love exploring new technologies and staying updated with the latest trends in the tech world. My current interests include web development, data science, and artificial intelligence.
-- **Problem Solver:** I enjoy tackling complex problems and finding efficient, elegant solutions. I believe that critical thinking and creativity are key to successful software development.
-- **Lifelong Learner:** I am committed to continuous learning and professional development. I regularly participate in online courses, hackathons, and coding challenges to sharpen my skills and stay ahead in the field.
-- **Team Player:** I thrive in collaborative environments and enjoy working with diverse teams to achieve common goals. I value open communication, mutual respect, and shared knowledge.
 ## Skills
 
-- **Programming Languages:**
-  - ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  - ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  - ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-  - ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-  - ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-  - ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Languages**
 
-## Education
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-- **Bachelor of Science in Software Engineering**
-  - COMSATS University
-  - Expected Graduation: [2027]
+**Web and mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B7285?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Backend and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-2E7D32?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1F7A54?style=flat-square&logo=supabase&logoColor=white)
+
+**DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-CC0000?style=flat-square&logo=ansible&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-B5302A?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## GitHub stats
+
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub activity over the last 12 months" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/languages.svg" alt="Languages used in my public repositories" width="100%">
+</p>
 
 ## Contact Me
 
@@ -41,15 +78,4 @@ My journey into software engineering started with a fascination for how technolo
 - [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khawajasinnan)
 - [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khsinnan123@gmail.com)
 
-## GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=khawajasinnan&show_icons=true&theme=radical)
-
-## Languages Used
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khawajasinnan&layout=compact&theme=radical)
-
-## Visitor Count
-
-![Visitor Count](https://komarev.com/ghpvc/?username=khawajasinnan&color=blue)
-
+![Profile views](https://komarev.com/ghpvc/?username=khawajasinnan&color=8a5f41)
