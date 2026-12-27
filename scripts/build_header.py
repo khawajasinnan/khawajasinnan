@@ -17,6 +17,7 @@ if os.environ.get("PROFILE_EMAIL"):
     DETAILS.insert(0, ("EMAIL", os.environ["PROFILE_EMAIL"]))
 TYPED = [
     "Hi there, I'm Sinnan Hussain.",
+    "I design product architecture.",
     "I build full-stack web apps.",
     "I build mobile apps with Flutter.",
     "I ship with Docker, Kubernetes and AWS.",

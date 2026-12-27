@@ -3,20 +3,23 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="Hi there, I'm Sinnan Hussain. I build full-stack web apps and Flutter mobile apps, and ship them with Docker, Kubernetes and AWS." width="100%">
+  <img src="assets/typing.svg" alt="Hi there, I'm Sinnan Hussain. I design product architecture, build full-stack web apps and Flutter mobile apps, and ship them with Docker, Kubernetes and AWS." width="100%">
 </p>
 
 ## About me
 
-I'm Sinnan, a software engineering student at COMSATS University, graduating in 2027. I like taking an idea all the way to a working product: the interface, the API behind it, the database, and the setup that gets it running on a server.
+I'm Sinnan, a software engineer studying at COMSATS University and graduating in 2027. I work on both product architecture and the code itself, and I like taking an idea all the way to a working product: the interface, the API behind it, the database, and the setup that gets it running on a server.
 
 I started with small games and practice programs in Python, Java and C++. Since then I've moved on to full applications: web platforms in React and Next.js, mobile apps in Flutter, and backends in Node.js and FastAPI. Two projects show where I am now. **Smart-Fit** is an AI fashion assistant that suggests clothes in your size and lets you try them on virtually. **Trade-Pulse** follows live currency rates and uses machine learning to forecast prices.
 
-Lately I've been focusing on what happens after the code is written. For my **Appointment Management System** I worked with Docker, Kubernetes, Terraform and Ansible on AWS, along with automated tests, security scans and live monitoring.
+I care about how a product is put together, not only whether it runs. Before building, I think through how to split the system into parts, how those parts talk to each other, and how the data is modelled. **Smart-Fit** has a single API gateway in front of seven backend services, **Hisaab** follows Clean Architecture to keep business rules separate from the interface and data, and my **Appointment Management System** is split into three tiers.
+
+Lately I've been focusing on what happens after the code is written. For the appointment system I worked with Docker, Kubernetes, Terraform and Ansible on AWS, along with automated tests, security scans and live monitoring.
 
 - 🎓 **Education:** BS Software Engineering, COMSATS University (expected 2027)
 - 🔭 **Recent work:** Smart-Fit and the Appointment Management System
-- 🌱 **Focusing on:** DevOps, cloud deployment and AI features in real apps
+- 🏗️ **Architecture:** system design, API design, data modelling, Clean Architecture and service-based backends
+- 🌱 **Focusing on:** product architecture, DevOps, cloud deployment and AI features in real apps
 - 💬 **Ask me about:** React, Next.js, Node.js, Flutter, Python and Docker
 - ⚡ **Fun fact:** I love fixing bugs for hours 😉
 
