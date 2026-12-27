@@ -25,51 +25,52 @@ Lately I've been focusing on what happens after the code is written. For the app
 
 ## Projects
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Smart-Fit](https://github.com/khawajasinnan/Smart-Fit) | AI fashion assistant for the Pakistani market, with a stylist chat and virtual try-on | Flutter, FastAPI, Supabase |
-| [Appointment Management System](https://github.com/khawajasinnan/appointment-management-system) | Online appointment booking with a full DevOps setup around it | Express, PostgreSQL, Kubernetes, Terraform |
-| [Trade-Pulse](https://github.com/khawajasinnan/Trade-pulse) | Forex analytics with live rates, price forecasts and news sentiment | Next.js, Express, Prisma |
-| [Hisaab](https://github.com/khawajasinnan/Hisaab) | Splits shared expenses and tracks who owes what | Flutter, Dart |
-| [My Portfolio](https://github.com/khawajasinnan/My-Portfolio) | Personal portfolio with an interactive 3D scene | React, Three.js, GSAP |
+<p align="center">
+  <a href="https://github.com/khawajasinnan/Smart-Fit"><img src="assets/projects/smart-fit.svg" alt="Smart-Fit: AI fashion assistant for the Pakistani market, with chat and virtual try-on" width="412"></a>
+  <a href="https://github.com/khawajasinnan/appointment-management-system"><img src="assets/projects/appointments.svg" alt="Appointment Management: Online appointment booking with a full DevOps setup around it" width="412"></a>
+  <a href="https://github.com/khawajasinnan/Trade-pulse"><img src="assets/projects/trade-pulse.svg" alt="Trade-Pulse: Forex analytics with live rates, price forecasts and news sentiment" width="412"></a>
+  <a href="https://github.com/khawajasinnan/Hisaab"><img src="assets/projects/hisaab.svg" alt="Hisaab: Splits shared expenses and tracks who owes what" width="412"></a>
+  <a href="https://github.com/khawajasinnan/My-Portfolio"><img src="assets/projects/portfolio.svg" alt="My Portfolio: Personal portfolio with an interactive 3D scene" width="412"></a>
+  <a href="https://github.com/khawajasinnan/ABU-UL-QASIM"><img src="assets/projects/abu-ul-qasim.svg" alt="Abu-ul-Qasim: Website for a blood donation society" width="412"></a>
+</p>
 
 ## Skills
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1b222b?style=for-the-badge&logo=python&logoColor=d9a07a)
+![JavaScript](https://img.shields.io/badge/JavaScript-1b222b?style=for-the-badge&logo=javascript&logoColor=d9a07a)
+![TypeScript](https://img.shields.io/badge/TypeScript-1b222b?style=for-the-badge&logo=typescript&logoColor=d9a07a)
+![Dart](https://img.shields.io/badge/Dart-1b222b?style=for-the-badge&logo=dart&logoColor=d9a07a)
+![Java](https://img.shields.io/badge/Java-1b222b?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-1b222b?style=for-the-badge&logo=cplusplus&logoColor=d9a07a)
 
 **Web and mobile**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B7285?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-1b222b?style=for-the-badge&logo=react&logoColor=d9a07a)
+![Next.js](https://img.shields.io/badge/Next.js-1b222b?style=for-the-badge&logo=nextdotjs&logoColor=d9a07a)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1b222b?style=for-the-badge&logo=tailwindcss&logoColor=d9a07a)
+![Three.js](https://img.shields.io/badge/Three.js-1b222b?style=for-the-badge&logo=threedotjs&logoColor=d9a07a)
+![Flutter](https://img.shields.io/badge/Flutter-1b222b?style=for-the-badge&logo=flutter&logoColor=d9a07a)
 
 **Backend and data**
 
-![Node.js](https://img.shields.io/badge/Node.js-2E7D32?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1F7A54?style=flat-square&logo=supabase&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1b222b?style=for-the-badge&logo=nodedotjs&logoColor=d9a07a)
+![Express](https://img.shields.io/badge/Express-1b222b?style=for-the-badge&logo=express&logoColor=d9a07a)
+![FastAPI](https://img.shields.io/badge/FastAPI-1b222b?style=for-the-badge&logo=fastapi&logoColor=d9a07a)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1b222b?style=for-the-badge&logo=postgresql&logoColor=d9a07a)
+![Prisma](https://img.shields.io/badge/Prisma-1b222b?style=for-the-badge&logo=prisma&logoColor=d9a07a)
+![Supabase](https://img.shields.io/badge/Supabase-1b222b?style=for-the-badge&logo=supabase&logoColor=d9a07a)
 
 **DevOps**
 
-![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-CC0000?style=flat-square&logo=ansible&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Jenkins](https://img.shields.io/badge/Jenkins-B5302A?style=flat-square&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1b222b?style=for-the-badge&logo=docker&logoColor=d9a07a)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1b222b?style=for-the-badge&logo=kubernetes&logoColor=d9a07a)
+![Terraform](https://img.shields.io/badge/Terraform-1b222b?style=for-the-badge&logo=terraform&logoColor=d9a07a)
+![Ansible](https://img.shields.io/badge/Ansible-1b222b?style=for-the-badge&logo=ansible&logoColor=d9a07a)
+![AWS](https://img.shields.io/badge/AWS-1b222b?style=for-the-badge)
+![Jenkins](https://img.shields.io/badge/Jenkins-1b222b?style=for-the-badge&logo=jenkins&logoColor=d9a07a)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1b222b?style=for-the-badge&logo=githubactions&logoColor=d9a07a)
 
 ## GitHub stats
 
@@ -81,10 +82,20 @@ Lately I've been focusing on what happens after the code is written. For the app
   <img src="assets/languages.svg" alt="Languages used in my public repositories" width="100%">
 </p>
 
-## Contact Me
+## Contact me
 
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-sinnan-hussain-0688b6278)
-- [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khawajasinnan)
-- [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khsinnan123@gmail.com)
+<div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=khawajasinnan&color=8a5f41)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1b222b?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2Q5YTA3YSI%2BPHBhdGggZD0iTTIgOGg0LjV2MTRIMnpNNC4yIDEuOGEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNOSA4aDQuM3YyYy44LTEuNCAyLjMwMC0yLjMwMCA0LjMwMC0yLjMwMCAzLjgwMCAwIDQuOTAwIDIuMzAwIDQuOTAwIDZWMjJIMTh2LTcuNTAwYzAtMS45MDAtLjUtMy0yLjEwMC0zLTEuNzAwIDAtMi40MDAgMS4yMDAtMi40MDAgM1YyMkg5eiIvPjwvc3ZnPg%3D%3D&logoColor=d9a07a)](https://www.linkedin.com/in/sinnan-hussain-0688b6278/)
+[![GitHub](https://img.shields.io/badge/GitHub-1b222b?style=for-the-badge&logo=github&logoColor=d9a07a)](https://github.com/khawajasinnan)
+[![Email](https://img.shields.io/badge/Email-1b222b?style=for-the-badge&logo=gmail&logoColor=d9a07a)](mailto:khsinnan123@gmail.com)
+
+</div>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=khawajasinnan&color=8a5f41" alt="Profile views">
+</p>

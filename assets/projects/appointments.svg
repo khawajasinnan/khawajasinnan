@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 168" width="412" height="168" role="img" aria-label="Appointment Management: Online appointment booking with a full DevOps setup around it. Express · PostgreSQL · Kubernetes" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#c08f6c" stop-opacity=".34"/><stop offset="1" stop-color="#c08f6c" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="412" height="168" rx="14"/></clipPath></defs>
+<style>.g{animation:breathe 7s ease-in-out -1.2s infinite alternate}@keyframes breathe{from{opacity:.35}to{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#c)"><rect width="412" height="168" fill="#12171e"/><circle class="g" cx="392" cy="6" r="150" fill="url(#g)"/></g>
+<rect x=".5" y=".5" width="411" height="167" rx="13.5" fill="none" stroke="#2f3843"/>
+<text x="24" y="43" font-size="21" font-weight="700" fill="#f4efe9">Appointment Management</text>
+<path d="M372 40l12-12m-9 0h9v9" fill="none" stroke="#d9a07a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="75" font-size="16" fill="#b4bdc7">Online appointment booking with a full</text>
+<text x="24" y="98" font-size="16" fill="#b4bdc7">DevOps setup around it</text>
+<text x="24" y="142" font-size="15" font-weight="600" fill="#d9a07a">Express · PostgreSQL · Kubernetes</text>
+</svg>

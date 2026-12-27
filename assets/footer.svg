@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 110" width="840" height="110" role="img" aria-label="Thanks for stopping by">
+<defs><clipPath id="c"><rect width="840" height="110" rx="14"/></clipPath></defs>
+<style>.w{animation:slide 14s linear infinite}.b{animation-duration:22s;animation-direction:reverse}@keyframes slide{to{transform:translateX(420px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#c)"><rect width="840" height="110" fill="#12171e"/>
+<path class="w b" d="M-420 82q105 -26 210 0t210 0q105 -26 210 0t210 0q105 -26 210 0t210 0V120H-420z" fill="#c08f6c" fill-opacity=".22"/>
+<path class="w" d="M-420 92q105 -20 210 0t210 0q105 -20 210 0t210 0q105 -20 210 0t210 0V120H-420z" fill="#c08f6c" fill-opacity=".4"/></g>
+<text x="420" y="46" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#f4efe9">Thanks for stopping by</text>
+</svg>
