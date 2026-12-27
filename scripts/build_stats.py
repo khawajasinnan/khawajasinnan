@@ -66,11 +66,12 @@ def stats_card(user, repos):
     cc = user["contributionsCollection"]
     cal = cc["contributionCalendar"]
     weeks = [w["contributionDays"] for w in cal["weeks"]]
+    sizes = language_sizes(repos)  # main languages: at least 1% of the code
     active = sum(1 for w in weeks for d in w if d["contributionCount"])
     tiles = [("Contributions", cal["totalContributions"]), ("Commits", cc["totalCommitContributions"]),
              ("Active days", active),
              ("Public repos", user["repositories"]["totalCount"]),
-             ("Languages used", len(language_sizes(repos))),
+             ("Main languages", sum(1 for v in sizes.values() if v >= .01 * sum(sizes.values()))),
              ("Pull requests, all time", user["pullRequests"]["totalCount"])]
     body = ""
     for i, (name, value) in enumerate(tiles):
