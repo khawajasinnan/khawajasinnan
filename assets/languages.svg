@@ -3,7 +3,7 @@
 <rect width="840" height="346" rx="14" fill="#12171e"/>
 <text x="32" y="44" font-size="19" font-weight="600" fill="#f4efe9">Languages in my public repos, by code size</text>
 <text x="32" y="87" font-size="16" fill="#f4efe9">Dart</text><rect class="row" style="animation-delay:0.00s" x="160" y="75" width="560.0" height="13" rx="4" fill="#c08f6c"/><text x="808" y="87" text-anchor="end" font-size="16" fill="#f4efe9">32.7%</text>
-<text x="32" y="119" font-size="16" fill="#f4efe9">Python</text><rect class="row" style="animation-delay:0.07s" x="160" y="107" width="424.7" height="13" rx="4" fill="#c08f6c"/><text x="808" y="119" text-anchor="end" font-size="16" fill="#f4efe9">24.8%</text>
+<text x="32" y="119" font-size="16" fill="#f4efe9">Python</text><rect class="row" style="animation-delay:0.07s" x="160" y="107" width="425.7" height="13" rx="4" fill="#c08f6c"/><text x="808" y="119" text-anchor="end" font-size="16" fill="#f4efe9">24.8%</text>
 <text x="32" y="151" font-size="16" fill="#f4efe9">TypeScript</text><rect class="row" style="animation-delay:0.14s" x="160" y="139" width="246.8" height="13" rx="4" fill="#c08f6c"/><text x="808" y="151" text-anchor="end" font-size="16" fill="#f4efe9">14.4%</text>
 <text x="32" y="183" font-size="16" fill="#f4efe9">JavaScript</text><rect class="row" style="animation-delay:0.21s" x="160" y="171" width="206.1" height="13" rx="4" fill="#c08f6c"/><text x="808" y="183" text-anchor="end" font-size="16" fill="#f4efe9">12.0%</text>
 <text x="32" y="215" font-size="16" fill="#f4efe9">CSS</text><rect class="row" style="animation-delay:0.28s" x="160" y="203" width="109.9" height="13" rx="4" fill="#c08f6c"/><text x="808" y="215" text-anchor="end" font-size="16" fill="#f4efe9">6.4%</text>
